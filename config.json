@@ -1,0 +1,1 @@
+{"log": {"loglevel": "warning"}, "inbounds": [{"port": 3000, "protocol": "vless", "settings": {"clients": [{"id": "b1dad430-d625-4aaf-b4d9-04556397bbd6"}], "decryption": "none"}, "streamSettings": {"network": "ws", "wsSettings": {"path": "/ws"}}}], "outbounds": [{"protocol": "freedom"}]}
